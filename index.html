@@ -98,7 +98,8 @@
   <li>To turn your speech into text, to translate it into the language you have selected, and to translate text you send with the Translate button</li>
   <li>To match the tone of the conversation you are in, when Smart tone is on</li>
   <li>To identify your account and keep your credit balance correct</li>
-  <li>To send you account emails: a one-time welcome message when you sign up and, if you have not used Voxly within a day, one reminder with the setup steps. We do not send marketing emails</li>
+  <li>To send you account emails: a one-time welcome message when you sign up and, if you have not used Voxly within a day, one reminder with the setup steps</li>
+  <li>To send you Voxly news by email (new features and tips, about once a month), only if you turn it on. Legal basis: your consent. You can stop at any time: in Settings under Privacy &amp; data (Product news by email), with the unsubscribe link in any news email, or by writing to us. From Voxly 3.20</li>
   <li>To grant credits you have paid for, and to handle refunds and payment disputes</li>
   <li>To keep the Application working and fix faults</li>
   <li>To meet legal obligations, including keeping accounting records</li>
@@ -109,13 +110,13 @@
 <table>
   <tr><th>Service</th><th>Provider</th><th>What it receives</th></tr>
   <tr><td>Firebase Authentication</td><td>Google LLC</td><td>Your Google account name and email, to sign you in</td></tr>
-  <tr><td>Firebase Firestore</td><td>Google LLC</td><td>Your account record, credit balance and credit history</td></tr>
+  <tr><td>Firebase Firestore</td><td>Google LLC</td><td>Your account record, credit balance, credit history and your email news choice</td></tr>
   <tr><td>Firebase Analytics</td><td>Google LLC</td><td>Anonymous usage events and crash reports</td></tr>
   <tr><td>Google Gemini</td><td>Google LLC</td><td>Your voice recording, to transcribe and translate it, text you send with the Translate button, to translate it, and with Smart tone your last few messages in the same app, to match the conversation</td></tr>
   <tr><td>Google Play Billing</td><td>Google LLC</td><td>Your payment, which Google processes. We receive only the order details.</td></tr>
   <tr><td>Google Play</td><td>Google LLC</td><td>App distribution and update checks</td></tr>
   <tr><td>GIPHY</td><td>GIPHY, Inc. (Shutterstock), United States</td><td>Your GIF search term, and your IP address when the pictures load</td></tr>
-  <tr><td>Resend</td><td>Resend, Inc. (sent from its EU region)</td><td>Your email address and first name, to deliver the welcome email and the one setup reminder</td></tr>
+  <tr><td>Resend</td><td>Resend, Inc. (sent from its EU region)</td><td>Your email address and first name, to deliver the welcome email, the one setup reminder and, if you turned it on, Voxly news</td></tr>
   <tr><td>Slack</td><td>Slack Technologies (Salesforce), United States</td><td>Short notices to our private team workspace when someone signs up, first uses voice, buys credits, sends a problem report or deletes their account. These carry your name and email (sign-up, first use, purchase), the pack, credits, country and Google Play order id (purchase), and your report, device and email (problem report). A deletion notice carries no name or email.</td></tr>
   <tr><td>Telegram</td><td>Telegram Messenger Inc.</td><td>The same notices as Slack, sent to the developer&#39;s private chat</td></tr>
   <tr><td>Hetzner Online GmbH</td><td>Germany</td><td>Hosts our server, where audio and text for translation pass through in transit</td></tr>
@@ -144,6 +145,8 @@
   <tr><td>Account details and credit balance</td><td>Until you delete your account</td></tr>
   <tr><td>Credit history</td><td>Until you delete your account</td></tr>
   <tr><td>Transcription records</td><td>Until you delete your account</td></tr>
+  <tr><td>Your email news choice (yes or no, when and where you chose it, the wording you saw, and the app version)</td><td>Until you delete your account</td></tr>
+  <tr><td>Record of news emails sent to you</td><td>12 months after sending, or sooner if you delete your account</td></tr>
   <tr><td>Deletion records</td><td>12 months from the day you delete your account, then removed automatically</td></tr>
   <tr><td>Purchase records</td><td>5 years from the end of the financial year the purchase falls in, as required by Danish bookkeeping law. Your name and email are removed from these records as soon as you delete your account.</td></tr>
   <tr><td>Free-credit eligibility record</td><td>Retained after account deletion, with no scheduled expiry, to prevent repeated introductory grants. Contains a hashed provider identity and grant date, not your name or email</td></tr>
@@ -157,7 +160,7 @@
   <p><strong>You can delete your account yourself, from inside the app.</strong> Open Voxly, go to Settings, and tap <strong>Delete account</strong> near the bottom of the page. In Voxly 3.18 and earlier it is under <strong>Privacy &amp; data</strong>. Deletion starts when you confirm; there is no scheduled waiting period. The process removes the account data listed below and requests removal of your sign-in account. If deletion does not complete as expected, contact support@voxlykeys.com for help completing deletion.</p>
   <p>If you no longer have the app installed, you can request deletion from our <a href="delete-account.html">Account Deletion page</a>.</p>
 </div>
-<p><strong>What is deleted:</strong> your stored account details, credit balance, credit history, and transcription records. We also request deletion of your sign-in account. Unused credits are forfeited and cannot be restored.</p>
+<p><strong>What is deleted:</strong> your stored account details, credit balance, credit history, transcription records, your email news choice and its history, and the record of news emails sent to you. We also request deletion of your sign-in account. Unused credits are forfeited and cannot be restored.</p>
 <p><strong>What is kept, and why.</strong> The following records remain after account deletion.</p>
 <p>The record that a purchase took place, including the amount, the Google Play order id, the country and the date. Accounting records have to be retained under Danish bookkeeping law, so these are not deleted. Your name and email are stripped from them at the moment you delete your account, but the record retains your account identifier (UID) and purchase identifiers so purchases and refunds can be traced. Removing your name and email does not remove these identifiers.</p>
 <p>A record of the deletion itself. This holds your email address, the reason you gave if you chose to give one, how long the account existed, and the credits left on it. We keep it to understand why people leave and to detect repeated abuse of the free credit grant. It is removed automatically 12 months after you delete your account. If you would rather it were removed sooner, email us at the address below and we will delete it.</p>
@@ -181,6 +184,7 @@
   <li>Delete your account and data yourself, in Settings (Delete account)</li>
   <li>Erase the words the keyboard has learned from your typing, in Settings under Privacy &amp; data</li>
   <li>Turn off Smart tone, or stop it including messages you type, in Settings under Voice &amp; Translate</li>
+  <li>Stop Voxly news emails at any time, in Settings under Privacy &amp; data, or with the link in any news email</li>
   <li>Sign out at any time</li>
   <li>Uninstall the Application to stop all data collection</li>
   <li>Revoke microphone access in your Android settings, which disables voice input but leaves the keyboard working for typing</li>
