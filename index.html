@@ -80,6 +80,8 @@
 
 <p><strong>Device and technical data.</strong> Through Firebase Analytics (Google LLC) we may receive your device's IP address, operating system version, basic app usage events, and crash reports, which we use to keep the Application working and to fix faults.</p>
 
+<p><strong>Daily usage count.</strong> From Voxly 3.21, once a day, the first time the keyboard opens, the Application tells our server that Voxly was used that day, together with the app version and the keyboard language you chose. It contains nothing you typed or said and does not say which app you were in. If you are signed in, it is linked to your account so that you are counted only once a day and once a month; for that we keep a marker with no name or email for 90 days, and it is deleted when you delete your account. If you are not signed in, it carries no account or device identifier and only adds one to that day's total. We use it to see how many people use the keyboard each day, not only the voice and Translate features. You can turn it off in Settings under Privacy &amp; data (Count me in daily usage).</p>
+
 <p><strong>Settings stored on your device.</strong> Your keyboard theme, key size, chosen language, and similar preferences are stored on your phone, not on our servers. If Android backup is turned on, they are included in your Google backup, so they can be restored when you reinstall the Application or set up a new phone; your sign-in and your learned words are not. Your chosen output language is also saved as a local preference, but it travels with each voice message or translation so the text comes back in that language. We retain the language used for each request in the transcription records described above until you delete your account; we do not store a separate server copy of your keyboard settings.</p>
 
 <h2>3. What We Do Not Collect</h2>
@@ -101,6 +103,7 @@
   <li>To send you account emails: a one-time welcome message when you sign up and, if you have not used Voxly within a day, one reminder with the setup steps</li>
   <li>To send you Voxly news by email (new features and tips, about once a month), only if you say yes. Voxly asks once, in Settings or in the keyboard's suggestion bar, and you can also turn it on in Settings under Privacy &amp; data. Saying no or ignoring the question changes nothing. Legal basis: your consent. You can stop at any time: in Settings under Privacy &amp; data (Product news by email), with the unsubscribe link in any news email, or by writing to us. From Voxly 3.20</li>
   <li>To grant credits you have paid for, and to handle refunds and payment disputes</li>
+  <li>To count how many people use the keyboard each day and each month (the daily usage count, which you can turn off)</li>
   <li>To keep the Application working and fix faults</li>
   <li>To meet legal obligations, including keeping accounting records</li>
 </ul>
@@ -145,6 +148,7 @@
   <tr><td>Account details and credit balance</td><td>Until you delete your account</td></tr>
   <tr><td>Credit history</td><td>Until you delete your account</td></tr>
   <tr><td>Transcription records</td><td>Until you delete your account</td></tr>
+  <tr><td>Daily usage count (a marker that you used Voxly on a day, with no name or email)</td><td>90 days, then removed automatically, or sooner if you delete your account. Counts with no account attached are kept as totals only</td></tr>
   <tr><td>Your email news choice (yes or no, when and where you chose it, the wording you saw, and the app version)</td><td>Until you delete your account</td></tr>
   <tr><td>Record of news emails sent to you</td><td>12 months after sending, or sooner if you delete your account</td></tr>
   <tr><td>Deletion records</td><td>12 months from the day you delete your account, then removed automatically</td></tr>
@@ -171,7 +175,7 @@
 <p>The Application is not directed at children under 13, and we do not knowingly collect personal information from anyone under 13. Where the law sets a higher minimum age for consenting to data processing, which is up to 16 in parts of the European Union, you must meet that age or have your parent's consent to use the Application. If you believe a child has provided us with personal information, contact us and we will delete it promptly. GIF results are restricted to the most conservative content rating GIPHY offers, and that restriction is applied on our server so it cannot be turned off from the app.</p>
 
 <h2>11. Data Security</h2>
-<p>All traffic between the Application, our server, and third-party services uses HTTPS encryption. Every request to our server carries your Firebase session token and is rejected without it, and our database rejects writes from the app entirely, so your balance cannot be altered from a device. No method of transmission over the internet is completely secure, but we do not retain the data most worth stealing: your audio and your text are gone before the request finishes.</p>
+<p>All traffic between the Application, our server, and third-party services uses HTTPS encryption. Every request to our server that uses your account carries your Firebase session token and is rejected without it, and our database rejects writes from the app entirely, so your balance cannot be altered from a device. No method of transmission over the internet is completely secure, but we do not retain the data most worth stealing: your audio and your text are gone before the request finishes.</p>
 
 <h2>12. Where Your Data Is Processed</h2>
 <p>Our server is located in the European Union. Google's services, including Firebase and Gemini, may process data outside the EU under Google's own safeguards and contractual terms. Your voice recording travels from your device to our EU server and on to Google for transcription, and is deleted immediately afterwards.</p>
